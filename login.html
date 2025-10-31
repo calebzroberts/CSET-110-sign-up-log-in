@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In</title>
+    <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+    <header>
+        
+    </header>
+
+    <main>
+        <div id="formBlock">
+            <img class="logo" src="Power-Train-Sports-Logo-All-Black.png">
+            <h1>Log In</h1>
+            <h2>To access your training information and schedule sessions.</h2>
+            <form id="loginForm">
+                <div>
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" placeholder="" required>
+                </div>
+                <div>
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" placeholder="" required>
+                </div>
+
+                <p id="warningText"></p>
+                <input class="submit" type="submit">
+            </form>
+
+            <p>Don't have an account?</p>
+            <button onclick="window.location.href='signup.html';">Sign Up</button>
+        </div>
+        
+    </main>
+
+    <footer>
+
+    </footer>
+
+    <script src="login.js"></script>
+    <script>
+        window.addEventListener("load", () => {
+            document.getElementById("formBlock").classList.add("slide-in-left");
+        });
+    </script>
+
+</body>
+</html>
